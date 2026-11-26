@@ -7,6 +7,7 @@ import com.example.bumi_sultan.databinding.ActivityBaseBinding
 import com.example.bumi_sultan.home.HomeFragment
 import com.example.bumi_sultan.message.MessageFragment
 import com.example.bumi_sultan.more.MoreFragment
+import com.example.bumi_sultan.note.NoteFragment
 
 class BaseActivity : AppCompatActivity() {
 
@@ -29,6 +30,10 @@ class BaseActivity : AppCompatActivity() {
                 }
                 R.id.message -> {
                     replaceFragment(MessageFragment())
+                    true
+                }
+                R.id.note -> {
+                    replaceFragment(NoteFragment())
                     true
                 }
                 R.id.more -> {

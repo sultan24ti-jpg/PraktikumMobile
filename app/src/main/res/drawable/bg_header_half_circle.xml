@@ -6,6 +6,6 @@
     android:viewportHeight="220">
     <!-- Background Header Model Setengah Lingkaran -->
     <path
-        android:fillColor="#6750A4"
+        android:fillColor="#5A3AAF"
         android:pathData="M0,0 L360,0 L360,150 C270,220 90,220 0,150 Z" />
 </vector>

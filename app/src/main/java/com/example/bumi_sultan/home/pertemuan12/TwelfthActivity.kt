@@ -55,7 +55,16 @@ class TwelfthActivity : AppCompatActivity() {
                 val photos = PhotoApiClient.apiService.getPhotos()
                 val adapter = PhotoAdapter(photos)
                 binding.rvGallery.adapter = adapter
+
+                /** List Tampil Vertical*/
                 binding.rvGallery.layoutManager = LinearLayoutManager(this@TwelfthActivity)
+
+                /** List Tampil Horizontal */
+                // binding.rvGallery.layoutManager = LinearLayoutManager(this@TwelfthActivity, LinearLayoutManager.HORIZONTAL, false)
+
+                /** List Tampil Grid */
+                // binding.rvGallery.layoutManager = GridLayoutManager(this@TwelfthActivity, 2)
+
             } catch (e: Exception) {
                 Toast.makeText(this@TwelfthActivity, "Gagal memuat gambar", Toast.LENGTH_SHORT).show()
             }
